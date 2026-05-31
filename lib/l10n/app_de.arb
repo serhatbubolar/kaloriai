@@ -1,0 +1,383 @@
+{
+  "@@locale": "de",
+  "appName": "Kaloriai",
+  
+  "login": "Anmelden",
+  "register": "Registrieren",
+  "email": "E-Mail",
+  "password": "Passwort",
+  "name": "Vollständiger Name",
+  "forgotPassword": "Passwort vergessen",
+  "noAccount": "Noch kein Konto? Registrieren",
+  "hasAccount": "Bereits ein Konto? Anmelden",
+  "continueJourney": "Setze deine Fitness-Reise dort fort, wo du aufgehört hast 🚀",
+  "trackEnergy": "Verfolge deine Energie und erreiche deine Ziele 💪",
+  
+  "daily": "Täglich",
+  "assistant": "Assistent",
+  "statistics": "Statistiken",
+  "profile": "Profil",
+  "logout": "Abmelden",
+  
+  "addMeal": "Mahlzeit hinzufügen",
+  "mealTitle": "Titel",
+  "mealDescription": "Beschreibung (optional)",
+  "content": "Inhalt:",
+  "addNewItem": "Neues Element hinzufügen",
+  "itemName": "Lebensmittelname",
+  "amount": "Menge",
+  "calories": "Kalorien",
+  "protein": "Protein",
+  "carbs": "Kohlenhydrate",
+  "totalCalories": "Gesamtkalorien",
+  "totalProtein": "Gesamtprotein",
+  "totalCarbs": "Gesamtkohlenhydrate",
+  "save": "Speichern",
+  "cancel": "Abbrechen",
+  "delete": "Löschen",
+  "edit": "Bearbeiten",
+  
+  "weeklySummary": "Wöchentliche Zusammenfassung",
+  "averageCalories": "Durchschnittliche Kalorien",
+  "averageProtein": "Durchschnittliches Protein",
+  "averageCarbs": "Durchschnittliche Kohlenhydrate",
+  
+  "subscription": "Abonnement",
+  "currentPlan": "Aktueller Plan",
+  "free": "Kostenlos",
+  "premium": "Premium",
+  "premiumPlus": "Premium Plus",
+  "monthly": "Monatlich",
+  "unlimited": "Unbegrenzt",
+  "mealCredits": "{count} Mahlzeiten-Guthaben",
+  "@mealCredits": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "aiQuestionCredits": "{count} KI-Assistenten-Fragen",
+  "@aiQuestionCredits": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "ads": "Werbung",
+  "adFree": "Werbefreie Erfahrung",
+  "prioritySupport": "Prioritätssupport",
+  "advancedStats": "Erweiterte Statistiken",
+  "specialAiRecommendations": "Spezielle KI-Empfehlungen",
+  "support24_7": "24/7 Support",
+  
+  "earnCredits": "Guthaben verdienen",
+  "watchAd": "Werbung ansehen",
+  "watchAdToEarn": "Guthaben durch Ansehen von Werbung verdienen",
+  "earnMealCredit": "Mahlzeiten-Guthaben verdienen",
+  "earnAiCredit": "KI-Fragen-Guthaben verdienen",
+  "canWatchIn": "Du kannst jetzt keine Werbung ansehen. Versuche es in {hours} Stunden {minutes} Minuten erneut.",
+  "@canWatchIn": {
+    "placeholders": {
+      "hours": {
+        "type": "int"
+      },
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  
+  "settings": "Einstellungen",
+  "dailyCalorieGoal": "Tägliches Kalorienziel",
+  "activityLevel": "Aktivitätsniveau",
+  "language": "Sprache",
+  "selectLanguage": "Sprache auswählen",
+  "turkish": "Türkçe",
+  "english": "English",
+  "german": "Deutsch",
+  "italian": "Italiano",
+  "french": "Français",
+  
+  "messages": "Nachrichten",
+  "noMessages": "Noch keine Nachrichten",
+  
+  "adminPanel": "Admin-Panel",
+  "users": "Benutzer",
+  "totalUsers": "Gesamtbenutzer",
+  "activeUsers": "Aktive Benutzer",
+  "sendMessage": "Nachricht senden",
+  "bulkMessage": "Massen-Nachricht",
+  "scheduledMessage": "Geplante Nachricht",
+  "messageTitle": "Nachrichtentitel",
+  "messageBody": "Nachrichteninhalt",
+  "selectDateTime": "Datum und Uhrzeit auswählen",
+  "createScheduledMessage": "Geplante Nachricht erstellen",
+  "scheduledMessages": "Geplante Nachrichten",
+  "noScheduledMessages": "Noch keine geplanten Nachrichten",
+  "pending": "Ausstehend",
+  "sent": "Gesendet",
+  "cancelled": "Abgebrochen",
+  "cancelMessage": "Abbrechen",
+  
+  "aiAssistant": "KI-Assistent",
+  "typeMessage": "Gebe deine Nachricht ein...",
+  "send": "Senden",
+  "noCredits": "Du hast keine KI-Fragen-Guthaben mehr",
+  
+  "error": "Fehler",
+  "success": "Erfolg",
+  "loading": "Lädt...",
+  "required": "Erforderlich",
+  "invalidEmail": "Gültige E-Mail eingeben",
+  "passwordTooShort": "Mindestens 6 Zeichen eingeben",
+  "nameRequired": "Name ist erforderlich",
+  
+  "todayMeals": "Heutige Mahlzeiten",
+  "noMealsToday": "Noch keine Mahlzeiten für heute hinzugefügt",
+  "addFirstMeal": "Füge deine erste Mahlzeit hinzu und leg los!",
+  "forgotPasswordTitle": "Passwort vergessen",
+  "forgotPasswordMessage": "Wir senden dir einen Passwort-Reset-Link an deine E-Mail-Adresse.",
+  "sendResetLink": "Reset-Link senden",
+  "resetLinkSent": "Reset-Link gesendet",
+  "checkEmail": "Überprüfe deine E-Mail",
+  "about": "Über",
+  "appVersion": "App-Version und Informationen",
+  "appInfo": "Kalorien-Tracking-App\nVersion: 1.0.0",
+  "ok": "OK",
+  "notifications": "Benachrichtigungen",
+  "notificationReminders": "Mahlzeiten-Erinnerungen und tägliche Zusammenfassungen",
+  "notificationsEnabled": "Benachrichtigungen aktiviert 🔔",
+  "notificationsDisabled": "Benachrichtigungen deaktiviert 🔕",
+  "size": "Größe",
+  "small": "Klein",
+  "medium": "Mittel",
+  "large": "Groß",
+  "selectPhoto": "Foto auswählen",
+  "camera": "Kamera",
+  "gallery": "Galerie",
+  "removePhoto": "Foto entfernen",
+  "mealSaved": "Mahlzeit gespeichert",
+  "mealDeleted": "Mahlzeit gelöscht",
+  "deleteMeal": "Mahlzeit löschen",
+  "deleteMealConfirm": "Bist du sicher, dass du diese Mahlzeit löschen möchtest?",
+  "yes": "Ja",
+  "no": "Nein",
+  "anonymousUser": "Anonymer Athlet",
+  "subscriptionPackages": "Abonnement-Pakete",
+  "perMonth": "/Monat",
+  "purchase": "Kaufen",
+  "current": "Aktuell",
+  "earnCreditsDescription": "Du kannst Mahlzeiten-Guthaben oder KI-Fragen-Guthaben durch Ansehen von Werbung verdienen",
+  "noCreditsMessage": "Du hast keine KI-Fragen-Guthaben mehr. Du kannst Guthaben verdienen, indem du Werbung auf der Guthaben verdienen-Seite ansiehst.",
+  "aiGreeting": "Hallo! Lass uns deine Mahlzeiten zusammen analysieren. Wie fühlst du dich heute?",
+  "selectMeal": "Mahlzeit auswählen",
+  "selectMealToAsk": "Wähle die Mahlzeit aus, über die du fragen möchtest",
+  "noMealsToSelect": "Noch keine Mahlzeiten",
+  "errorOccurred": "Entschuldigung, ein Fehler ist aufgetreten. Bitte versuche es erneut.",
+  "aboutMeal": "Ich frage nach dieser Mahlzeit",
+  
+  "aiDietitianAssistant": "Dein KI-Ernährungsberater-Assistent",
+  "analyzesMeals": "Analysiert deine Mahlzeiten und gibt Empfehlungen",
+  "totalCalories": "Gesamtkalorien",
+  "activityAndRoles": "Aktivität und Rollen",
+  "mostConsumed": "Am meisten konsumiert",
+  "statsLoadError": "Statistiken konnten nicht geladen werden",
+  "errorOccurredWithDetails": "Entschuldigung, ein Fehler ist aufgetreten. Bitte versuche es erneut. Fehler: {error}",
+  "@errorOccurredWithDetails": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "foodName": "Lebensmittelname",
+  "aiAnalyzing": "KI analysiert...",
+  "dailyProteinGoal": "Tägliches Proteinziel",
+  "dailyCarbsGoal": "Tägliches Kohlenhydratziel",
+  "caloriesKcal": "Kalorien (kcal)",
+  "proteinGrams": "Protein (Gramm)",
+  "carbsGrams": "Kohlenhydrate (Gramm)",
+  "goalsUpdatedSuccessfully": "Ziele erfolgreich aktualisiert! 🎯",
+  "activityLevelUpdated": "Aktivitätsniveau aktualisiert! 💪",
+  "dailyGoals": "Tägliche Ziele",
+  "watchAdEarnCredits": "Werbung ansehen, Guthaben verdienen!",
+  "earnCreditsPerAd": "Verdiene 2 Mahlzeiten + 2 Fragen-Guthaben pro Werbung",
+  "currentCredits": "Deine aktuellen Guthaben",
+  "mealCredit": "Mahlzeiten-Guthaben",
+  "questionCredit": "Fragen-Guthaben",
+  "watchAdButton": "Werbung ansehen",
+  "earnedCredits": "🎉 Du hast 2 Mahlzeiten + 2 Fragen-Guthaben verdient!",
+  "cannotWatchAdNow": "Du kannst erst nach 24 Stunden wieder Werbung ansehen. Verbleibende Zeit: {hours} Stunden",
+  "@cannotWatchAdNow": {
+    "placeholders": {
+      "hours": {
+        "type": "int"
+      }
+    }
+  },
+  "needLogin": "Du musst dich anmelden",
+  "subscriptionTitle": "Abonnement",
+  "freePlan": "Kostenlos",
+  "freePlanPrice": "0₺",
+  "freePlanPeriod": "Unbegrenzt",
+  "freePlanFeatures1": "5 Mahlzeiten-Guthaben",
+  "freePlanFeatures2": "5 KI-Assistenten-Fragen",
+  "freePlanFeatures3": "Werbung",
+  "premiumPlanPrice": "199,99₺",
+  "premiumPlanPeriod": "Monatlich",
+  "premiumPlanFeatures1": "100 Mahlzeiten-Guthaben",
+  "premiumPlanFeatures2": "100 KI-Assistenten-Fragen",
+  "premiumPlanFeatures3": "Werbefreie Erfahrung",
+  "premiumPlanFeatures4": "Prioritätssupport",
+  "premiumPlusPlanPrice": "399,99₺",
+  "premiumPlusPlanFeatures1": "Unbegrenzte Mahlzeiten-Guthaben",
+  "premiumPlusPlanFeatures2": "Unbegrenzte KI-Assistenten-Fragen",
+  "premiumPlusPlanFeatures3": "Alle Premium-Funktionen",
+  "premiumPlusPlanFeatures4": "Erweiterte Statistiken",
+  "premiumPlusPlanFeatures5": "Spezielle KI-Empfehlungen",
+  "premiumPlusPlanFeatures6": "24/7 Support",
+  "viewPackages": "Pakete anzeigen",
+  "errorOccurred": "Fehler: {error}",
+  "@errorOccurred": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "myMessages": "Meine Nachrichten",
+  "noMessagesYet": "Noch keine Nachrichten",
+  "untitled": "Ohne Titel",
+  "close": "Schließen",
+  "deleteMessage": "Löschen",
+  "messageDeleteError": "Nachricht konnte nicht gelöscht werden: {error}",
+  "@messageDeleteError": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "now": "Jetzt",
+  "minutesAgo": "vor {minutes} Minuten",
+  "@minutesAgo": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "hoursAgo": "vor {hours} Stunden",
+  "@hoursAgo": {
+    "placeholders": {
+      "hours": {
+        "type": "int"
+      }
+    }
+  },
+  "yesterday": "Gestern",
+  "daysAgo": "vor {days} Tagen",
+  "@daysAgo": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "adminPanelTitle": "Admin-Panel",
+  "noAccess": "Du hast keinen Zugriff auf diese Seite.",
+  "statistics": "Statistiken",
+  "subscriptionStats": "Abonnement-Statistiken",
+  "sendBulkMessage": "Massen-Nachricht senden",
+  "createScheduled": "Geplante Nachricht erstellen",
+  "scheduledMessagesList": "Geplante Nachrichten",
+  "deleteConfirm": "Bist du sicher, dass du diese Nachricht löschen möchtest?",
+  "mealAddedSuccessfully": "Mahlzeit erfolgreich hinzugefügt! 🎉",
+  "selectMealOptional": "Mahlzeit auswählen (Optional)",
+  "askAboutMeal": "Frage zu {mealTitle}...",
+  "@askAboutMeal": {
+    "placeholders": {
+      "mealTitle": {
+        "type": "String"
+      }
+    }
+  },
+  "askAiAssistant": "KI-Assistenten fragen...",
+  "removeMealSelection": "Mahlzeit-Auswahl entfernen",
+  "typing": "Tippt...",
+  "photo": "Foto",
+  "description": "Beschreibung",
+  "totalCaloriesLabel": "Gesamtkalorien",
+  "notificationsOn": "Benachrichtigungen aktiviert",
+  "notificationsOff": "Benachrichtigungen deaktiviert",
+  "appSettings": "App-Einstellungen",
+  "invalidEmailAddress": "Gültige E-Mail-Adresse eingeben",
+  "passwordResetLinkSent": "Passwort-Reset-Link wurde an deine E-Mail-Adresse gesendet.",
+  "okButton": "OK",
+  "sendButton": "Senden",
+  "cancelButton": "Abbrechen",
+  "anErrorOccurred": "Ein Fehler ist aufgetreten",
+  "pleaseTryAgain": "Ein Fehler ist aufgetreten. Bitte versuche es erneut.",
+  "unreadMessage": "{count} ungelesene Nachrichten",
+  "@unreadMessage": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "adminMessages": "Admin-Nachrichten",
+  "titleAndPhotoRequired": "Titel und Foto sind erforderlich",
+  "atLeastOneItemRequired": "Du musst mindestens ein Element hinzufügen",
+  "managementAndStatistics": "Verwaltung und Statistiken",
+  "purchaseError": "Kauf-Fehler: {error}",
+  "@purchaseError": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "subscriptionActivated": "🎉 Dein {type} Abonnement wurde aktiviert!",
+  "@subscriptionActivated": {
+    "placeholders": {
+      "type": {
+        "type": "String"
+      }
+    }
+  },
+  "subscriptionActivationFailed": "Abonnement konnte nicht aktiviert werden: {error}",
+  "@subscriptionActivationFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "nextAdWaitHours": "Du musst {hours} Stunden {minutes} Minuten auf die nächste Werbung warten",
+  "@nextAdWaitHours": {
+    "placeholders": {
+      "hours": {
+        "type": "int"
+      },
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "nextAdWaitMinutes": "Du musst {minutes} Minuten auf die nächste Werbung warten",
+  "@nextAdWaitMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "adLoading": "Werbung wird geladen...",
+  "watchAdButton": "Werbung ansehen",
+  "earnUnlimitedCredits": "Du kannst unbegrenzte Guthaben durch Ansehen von Werbung verdienen!"
+}
+

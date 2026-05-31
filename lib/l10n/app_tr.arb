@@ -1,0 +1,386 @@
+{
+  "@@locale": "tr",
+  "appName": "Kaloriai",
+  "@appName": {
+    "description": "Uygulama adı"
+  },
+  
+  "login": "Giriş Yap",
+  "register": "Kayıt Ol",
+  "email": "E-posta",
+  "password": "Şifre",
+  "name": "Ad Soyad",
+  "forgotPassword": "Şifremi Unuttum",
+  "noAccount": "Hesabın yok mu? Kayıt ol",
+  "hasAccount": "Hesabın var mı? Giriş yap",
+  "continueJourney": "Fitness yolculuğuna kaldığın yerden devam et 🚀",
+  "trackEnergy": "Enerjini takip et, hedeflerine ulaş 💪",
+  
+  "daily": "Günlük",
+  "assistant": "Asistan",
+  "statistics": "İstatistik",
+  "profile": "Profil",
+  "logout": "Çıkış",
+  
+  "addMeal": "Öğün Ekle",
+  "mealTitle": "Başlık",
+  "mealDescription": "Açıklama (opsiyonel)",
+  "content": "İçerik:",
+  "addNewItem": "Yeni Öğe Ekle",
+  "itemName": "Besin Adı",
+  "amount": "Miktar",
+  "calories": "Kalori",
+  "protein": "Protein",
+  "carbs": "Karbonhidrat",
+  "totalCalories": "Toplam Kalori",
+  "totalProtein": "Toplam Protein",
+  "totalCarbs": "Toplam Karbonhidrat",
+  "save": "Kaydet",
+  "cancel": "İptal",
+  "delete": "Sil",
+  "edit": "Düzenle",
+  
+  "weeklySummary": "Haftalık Özet",
+  "averageCalories": "Ortalama Kalori",
+  "averageProtein": "Ortalama Protein",
+  "averageCarbs": "Ortalama Karbonhidrat",
+  
+  "subscription": "Abonelik",
+  "currentPlan": "Mevcut Plan",
+  "free": "Ücretsiz",
+  "premium": "Premium",
+  "premiumPlus": "Premium Plus",
+  "monthly": "Aylık",
+  "unlimited": "Sınırsız",
+  "mealCredits": "{count} öğün ekleme hakkı",
+  "@mealCredits": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "aiQuestionCredits": "{count} AI asistan sorusu",
+  "@aiQuestionCredits": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "ads": "Reklamlar",
+  "adFree": "Reklamsız deneyim",
+  "prioritySupport": "Öncelikli destek",
+  "advancedStats": "Gelişmiş istatistikler",
+  "specialAiRecommendations": "Özel AI önerileri",
+  "support24_7": "7/24 destek",
+  
+  "earnCredits": "Hak Kazan",
+  "watchAd": "Reklam İzle",
+  "watchAdToEarn": "Reklam izleyerek hak kazan",
+  "earnMealCredit": "Öğün ekleme hakkı kazan",
+  "earnAiCredit": "AI sorusu hakkı kazan",
+  "canWatchIn": "Şu anda reklam izleyemezsiniz. {hours} saat {minutes} dakika sonra tekrar deneyin.",
+  "@canWatchIn": {
+    "placeholders": {
+      "hours": {
+        "type": "int"
+      },
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  
+  "settings": "Ayarlar",
+  "dailyCalorieGoal": "Günlük Kalori Hedefi",
+  "activityLevel": "Aktivite Seviyesi",
+  "language": "Dil",
+  "selectLanguage": "Dil Seç",
+  "turkish": "Türkçe",
+  "english": "English",
+  "german": "Deutsch",
+  "italian": "Italiano",
+  "french": "Français",
+  
+  "messages": "Mesajlar",
+  "noMessages": "Henüz mesaj yok",
+  
+  "adminPanel": "Admin Paneli",
+  "users": "Kullanıcılar",
+  "totalUsers": "Toplam Kullanıcı",
+  "activeUsers": "Aktif Kullanıcı",
+  "sendMessage": "Mesaj Gönder",
+  "bulkMessage": "Toplu Mesaj",
+  "scheduledMessage": "Zamanlanmış Mesaj",
+  "messageTitle": "Mesaj Başlığı",
+  "messageBody": "Mesaj İçeriği",
+  "selectDateTime": "Tarih ve Saat Seç",
+  "createScheduledMessage": "Zamanlanmış Mesaj Oluştur",
+  "scheduledMessages": "Zamanlanmış Mesajlar",
+  "noScheduledMessages": "Henüz zamanlanmış mesaj yok",
+  "pending": "Bekliyor",
+  "sent": "Gönderildi",
+  "cancelled": "İptal Edildi",
+  "cancelMessage": "İptal Et",
+  
+  "aiAssistant": "AI Asistan",
+  "typeMessage": "Mesajınızı yazın...",
+  "send": "Gönder",
+  "noCredits": "AI sorusu hakkınız kalmadı",
+  
+  "error": "Hata",
+  "success": "Başarılı",
+  "loading": "Yükleniyor...",
+  "required": "Zorunlu",
+  "invalidEmail": "Geçerli bir e-posta girin",
+  "passwordTooShort": "En az 6 karakter girin",
+  "nameRequired": "Ad zorunlu",
+  
+  "todayMeals": "Bugünkü Öğünlerin",
+  "noMealsToday": "Henüz bugün için öğün eklenmemiş",
+  "addFirstMeal": "İlk öğününü ekle ve başla!",
+  "forgotPasswordTitle": "Şifremi Unuttum",
+  "forgotPasswordMessage": "E-posta adresinize şifre sıfırlama bağlantısı göndereceğiz.",
+  "sendResetLink": "Sıfırlama Bağlantısı Gönder",
+  "resetLinkSent": "Sıfırlama bağlantısı gönderildi",
+  "checkEmail": "E-postanızı kontrol edin",
+  "about": "Hakkında",
+  "appVersion": "Uygulama versiyonu ve bilgileri",
+  "appInfo": "Kalori takip uygulaması\nVersiyon: 1.0.0",
+  "ok": "Tamam",
+  "notifications": "Bildirimler",
+  "notificationReminders": "Öğün hatırlatmaları ve günlük özetler",
+  "notificationsEnabled": "Bildirimler açıldı 🔔",
+  "notificationsDisabled": "Bildirimler kapatıldı 🔕",
+  "size": "Boyut",
+  "small": "Küçük",
+  "medium": "Orta",
+  "large": "Büyük",
+  "selectPhoto": "Fotoğraf Seç",
+  "camera": "Kamera",
+  "gallery": "Galeri",
+  "removePhoto": "Fotoğrafı Kaldır",
+  "mealSaved": "Öğün kaydedildi",
+  "mealDeleted": "Öğün silindi",
+  "deleteMeal": "Öğünü Sil",
+  "deleteMealConfirm": "Bu öğünü silmek istediğinizden emin misiniz?",
+  "yes": "Evet",
+  "no": "Hayır",
+  "anonymousUser": "İsimsiz Sporcu",
+  "subscriptionPackages": "Abonelik Paketleri",
+  "perMonth": "/ay",
+  "purchase": "Satın Al",
+  "current": "Mevcut",
+  "earnCreditsDescription": "Reklam izleyerek öğün ekleme veya AI sorusu hakkı kazanabilirsiniz",
+  "noCreditsMessage": "AI soru hakkınız kalmadı. Hak kazan sayfasından reklam izleyerek hak kazanabilirsiniz.",
+  "aiGreeting": "Merhaba! Öğünlerini birlikte analiz edelim. Bugün nasıl hissediyorsun?",
+  "selectMeal": "Öğün Seç",
+  "selectMealToAsk": "Hakkında soru sormak istediğin öğünü seç",
+  "noMealsToSelect": "Henüz öğün yok",
+  "errorOccurred": "Üzgünüm, bir hata oluştu. Lütfen tekrar deneyin.",
+  "aboutMeal": "Bu öğün hakkında soruyorum",
+  
+  "aiDietitianAssistant": "AI Diyetisyen Asistanın",
+  "analyzesMeals": "Öğünlerini analiz edip öneriler sunar",
+  "totalCalories": "Toplam Kalori",
+  "activityAndRoles": "Aktivite ve Roller",
+  "mostConsumed": "En çok tüketilen",
+  "statsLoadError": "İstatistikler yüklenemedi",
+  "errorOccurredWithDetails": "Üzgünüm, bir hata oluştu. Lütfen tekrar deneyin. Hata: {error}",
+  "@errorOccurredWithDetails": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "foodName": "Yemek Adı",
+  "aiAnalyzing": "AI analiz ediyor...",
+  "dailyProteinGoal": "Günlük Protein Hedefi",
+  "dailyCarbsGoal": "Günlük Karbonhidrat Hedefi",
+  "caloriesKcal": "Kalori (kcal)",
+  "proteinGrams": "Protein (gram)",
+  "carbsGrams": "Karbonhidrat (gram)",
+  "goalsUpdatedSuccessfully": "Hedefler başarıyla güncellendi! 🎯",
+  "activityLevelUpdated": "Aktivite seviyesi güncellendi! 💪",
+  "dailyGoals": "Günlük Hedefler",
+  "watchAdEarnCredits": "Reklam İzle, Hak Kazan!",
+  "earnCreditsPerAd": "Her reklam için 2 öğün + 2 soru hakkı kazan",
+  "currentCredits": "Mevcut Haklarınız",
+  "mealCredit": "Öğün Hakkı",
+  "questionCredit": "Soru Hakkı",
+  "watchAdButton": "Reklam İzle",
+  "earnedCredits": "🎉 2 öğün + 2 soru hakkı kazandınız!",
+  "cannotWatchAdNow": "24 saat geçmeden tekrar reklam izleyemezsiniz. Kalan süre: {hours} saat",
+  "@cannotWatchAdNow": {
+    "placeholders": {
+      "hours": {
+        "type": "int"
+      }
+    }
+  },
+  "needLogin": "Giriş yapmanız gerekiyor",
+  "subscriptionTitle": "Abonelik",
+  "freePlan": "Ücretsiz",
+  "freePlanPrice": "0₺",
+  "freePlanPeriod": "Süresiz",
+  "freePlanFeatures1": "5 öğün ekleme hakkı",
+  "freePlanFeatures2": "5 AI asistan sorusu",
+  "freePlanFeatures3": "Reklamlar",
+  "premiumPlanPrice": "199,99₺",
+  "premiumPlanPeriod": "Aylık",
+  "premiumPlanFeatures1": "100 öğün ekleme hakkı",
+  "premiumPlanFeatures2": "100 AI asistan sorusu",
+  "premiumPlanFeatures3": "Reklamsız deneyim",
+  "premiumPlanFeatures4": "Öncelikli destek",
+  "premiumPlusPlanPrice": "399,99₺",
+  "premiumPlusPlanFeatures1": "Sınırsız öğün ekleme",
+  "premiumPlusPlanFeatures2": "Sınırsız AI asistan sorusu",
+  "premiumPlusPlanFeatures3": "Tüm Premium özellikler",
+  "premiumPlusPlanFeatures4": "Gelişmiş istatistikler",
+  "premiumPlusPlanFeatures5": "Özel AI önerileri",
+  "premiumPlusPlanFeatures6": "7/24 destek",
+  "viewPackages": "Paketleri görüntüle",
+  "errorOccurred": "Hata: {error}",
+  "@errorOccurred": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "myMessages": "Mesajlarım",
+  "noMessagesYet": "Henüz mesajınız yok",
+  "untitled": "Başlıksız",
+  "close": "Kapat",
+  "deleteMessage": "Sil",
+  "messageDeleteError": "Mesaj silinemedi: {error}",
+  "@messageDeleteError": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "now": "Şimdi",
+  "minutesAgo": "{minutes} dakika önce",
+  "@minutesAgo": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "hoursAgo": "{hours} saat önce",
+  "@hoursAgo": {
+    "placeholders": {
+      "hours": {
+        "type": "int"
+      }
+    }
+  },
+  "yesterday": "Dün",
+  "daysAgo": "{days} gün önce",
+  "@daysAgo": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "adminPanelTitle": "Admin Panel",
+  "noAccess": "Bu sayfaya erişim yetkiniz yok.",
+  "statistics": "İstatistikler",
+  "subscriptionStats": "Abonelik İstatistikleri",
+  "sendBulkMessage": "Toplu Mesaj Gönder",
+  "createScheduled": "Zamanlanmış Mesaj Oluştur",
+  "scheduledMessagesList": "Zamanlanmış Mesajlar",
+  "deleteConfirm": "Bu mesajı silmek istediğinizden emin misiniz?",
+  "mealAddedSuccessfully": "Öğün başarıyla eklendi! 🎉",
+  "selectMealOptional": "Öğün Seç (Opsiyonel)",
+  "askAboutMeal": "{mealTitle} hakkında sor...",
+  "@askAboutMeal": {
+    "placeholders": {
+      "mealTitle": {
+        "type": "String"
+      }
+    }
+  },
+  "askAiAssistant": "AI asistanına sor...",
+  "removeMealSelection": "Öğün seçimini kaldır",
+  "typing": "Yazıyor...",
+  "photo": "Fotoğraf",
+  "description": "Açıklama",
+  "totalCaloriesLabel": "Toplam Kalori",
+  "notificationsOn": "Bildirimler açık",
+  "notificationsOff": "Bildirimler kapalı",
+  "appSettings": "Uygulama Ayarları",
+  "invalidEmailAddress": "Geçerli bir e-posta adresi girin",
+  "passwordResetLinkSent": "Şifre sıfırlama bağlantısı e-posta adresinize gönderildi.",
+  "okButton": "Tamam",
+  "sendButton": "Gönder",
+  "cancelButton": "İptal",
+  "anErrorOccurred": "Bir hata oluştu",
+  "pleaseTryAgain": "Bir hata oluştu. Lütfen tekrar deneyin.",
+  "unreadMessage": "{count} okunmamış mesaj",
+  "@unreadMessage": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "adminMessages": "Admin mesajları",
+  "titleAndPhotoRequired": "Başlık ve fotoğraf zorunludur",
+  "atLeastOneItemRequired": "En az bir öğe eklemelisiniz",
+  "managementAndStatistics": "Yönetim ve istatistikler",
+  "purchaseError": "Satın alma hatası: {error}",
+  "@purchaseError": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "subscriptionActivated": "🎉 {type} aboneliğiniz aktif edildi!",
+  "@subscriptionActivated": {
+    "placeholders": {
+      "type": {
+        "type": "String"
+      }
+    }
+  },
+  "subscriptionActivationFailed": "Abonelik aktif edilemedi: {error}",
+  "@subscriptionActivationFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "nextAdWaitHours": "Bir sonraki reklam için {hours} saat {minutes} dakika beklemelisiniz",
+  "@nextAdWaitHours": {
+    "placeholders": {
+      "hours": {
+        "type": "int"
+      },
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "nextAdWaitMinutes": "Bir sonraki reklam için {minutes} dakika beklemelisiniz",
+  "@nextAdWaitMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "adLoading": "Reklam Yükleniyor...",
+  "watchAdButton": "Reklam İzle",
+  "earnUnlimitedCredits": "Reklam izleyerek sınırsız hak kazanabilirsiniz!"
+}
+

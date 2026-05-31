@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "875840248756",
+    "project_id": "kaloriai-7def8",
+    "storage_bucket": "kaloriai-7def8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:875840248756:android:7ed5a70324c761c7dd30e1",
+        "android_client_info": {
+          "package_name": "com.serhatbubolar.kaloriai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCZ-oYcw228fj6eD7ozifuKKpgMVqMEpMk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

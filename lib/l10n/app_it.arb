@@ -1,0 +1,383 @@
+{
+  "@@locale": "it",
+  "appName": "Kaloriai",
+  
+  "login": "Accedi",
+  "register": "Registrati",
+  "email": "Email",
+  "password": "Password",
+  "name": "Nome completo",
+  "forgotPassword": "Password dimenticata",
+  "noAccount": "Non hai un account? Registrati",
+  "hasAccount": "Hai già un account? Accedi",
+  "continueJourney": "Continua il tuo viaggio fitness da dove l'hai lasciato 🚀",
+  "trackEnergy": "Traccia la tua energia e raggiungi i tuoi obiettivi 💪",
+  
+  "daily": "Giornaliero",
+  "assistant": "Assistente",
+  "statistics": "Statistiche",
+  "profile": "Profilo",
+  "logout": "Esci",
+  
+  "addMeal": "Aggiungi Pasto",
+  "mealTitle": "Titolo",
+  "mealDescription": "Descrizione (opzionale)",
+  "content": "Contenuto:",
+  "addNewItem": "Aggiungi Nuovo Elemento",
+  "itemName": "Nome Alimento",
+  "amount": "Quantità",
+  "calories": "Calorie",
+  "protein": "Proteine",
+  "carbs": "Carboidrati",
+  "totalCalories": "Calorie Totali",
+  "totalProtein": "Proteine Totali",
+  "totalCarbs": "Carboidrati Totali",
+  "save": "Salva",
+  "cancel": "Annulla",
+  "delete": "Elimina",
+  "edit": "Modifica",
+  
+  "weeklySummary": "Riepilogo Settimanale",
+  "averageCalories": "Calorie Medie",
+  "averageProtein": "Proteine Medie",
+  "averageCarbs": "Carboidrati Medi",
+  
+  "subscription": "Abbonamento",
+  "currentPlan": "Piano Attuale",
+  "free": "Gratuito",
+  "premium": "Premium",
+  "premiumPlus": "Premium Plus",
+  "monthly": "Mensile",
+  "unlimited": "Illimitato",
+  "mealCredits": "{count} crediti pasto",
+  "@mealCredits": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "aiQuestionCredits": "{count} domande assistente AI",
+  "@aiQuestionCredits": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "ads": "Pubblicità",
+  "adFree": "Esperienza senza pubblicità",
+  "prioritySupport": "Supporto prioritario",
+  "advancedStats": "Statistiche avanzate",
+  "specialAiRecommendations": "Raccomandazioni AI speciali",
+  "support24_7": "Supporto 24/7",
+  
+  "earnCredits": "Guadagna Crediti",
+  "watchAd": "Guarda Pubblicità",
+  "watchAdToEarn": "Guadagna crediti guardando pubblicità",
+  "earnMealCredit": "Guadagna credito pasto",
+  "earnAiCredit": "Guadagna credito domanda AI",
+  "canWatchIn": "Non puoi guardare pubblicità in questo momento. Riprova tra {hours} ore {minutes} minuti.",
+  "@canWatchIn": {
+    "placeholders": {
+      "hours": {
+        "type": "int"
+      },
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  
+  "settings": "Impostazioni",
+  "dailyCalorieGoal": "Obiettivo Calorie Giornaliere",
+  "activityLevel": "Livello di Attività",
+  "language": "Lingua",
+  "selectLanguage": "Seleziona Lingua",
+  "turkish": "Türkçe",
+  "english": "English",
+  "german": "Deutsch",
+  "italian": "Italiano",
+  "french": "Français",
+  
+  "messages": "Messaggi",
+  "noMessages": "Nessun messaggio ancora",
+  
+  "adminPanel": "Pannello Admin",
+  "users": "Utenti",
+  "totalUsers": "Utenti Totali",
+  "activeUsers": "Utenti Attivi",
+  "sendMessage": "Invia Messaggio",
+  "bulkMessage": "Messaggio di Massa",
+  "scheduledMessage": "Messaggio Programmato",
+  "messageTitle": "Titolo Messaggio",
+  "messageBody": "Contenuto Messaggio",
+  "selectDateTime": "Seleziona Data e Ora",
+  "createScheduledMessage": "Crea Messaggio Programmato",
+  "scheduledMessages": "Messaggi Programmati",
+  "noScheduledMessages": "Nessun messaggio programmato ancora",
+  "pending": "In Attesa",
+  "sent": "Inviato",
+  "cancelled": "Annullato",
+  "cancelMessage": "Annulla",
+  
+  "aiAssistant": "Assistente AI",
+  "typeMessage": "Scrivi il tuo messaggio...",
+  "send": "Invia",
+  "noCredits": "Non hai più crediti domande AI",
+  
+  "error": "Errore",
+  "success": "Successo",
+  "loading": "Caricamento...",
+  "required": "Obbligatorio",
+  "invalidEmail": "Inserisci un'email valida",
+  "passwordTooShort": "Inserisci almeno 6 caratteri",
+  "nameRequired": "Il nome è obbligatorio",
+  
+  "todayMeals": "Pasti di Oggi",
+  "noMealsToday": "Nessun pasto aggiunto per oggi ancora",
+  "addFirstMeal": "Aggiungi il tuo primo pasto e inizia!",
+  "forgotPasswordTitle": "Password Dimenticata",
+  "forgotPasswordMessage": "Ti invieremo un link per reimpostare la password al tuo indirizzo email.",
+  "sendResetLink": "Invia Link di Reset",
+  "resetLinkSent": "Link di reset inviato",
+  "checkEmail": "Controlla la tua email",
+  "about": "Informazioni",
+  "appVersion": "Versione app e informazioni",
+  "appInfo": "App per il tracciamento delle calorie\nVersione: 1.0.0",
+  "ok": "OK",
+  "notifications": "Notifiche",
+  "notificationReminders": "Promemoria pasti e riepiloghi giornalieri",
+  "notificationsEnabled": "Notifiche abilitate 🔔",
+  "notificationsDisabled": "Notifiche disabilitate 🔕",
+  "size": "Dimensione",
+  "small": "Piccolo",
+  "medium": "Medio",
+  "large": "Grande",
+  "selectPhoto": "Seleziona Foto",
+  "camera": "Fotocamera",
+  "gallery": "Galleria",
+  "removePhoto": "Rimuovi Foto",
+  "mealSaved": "Pasto salvato",
+  "mealDeleted": "Pasto eliminato",
+  "deleteMeal": "Elimina Pasto",
+  "deleteMealConfirm": "Sei sicuro di voler eliminare questo pasto?",
+  "yes": "Sì",
+  "no": "No",
+  "anonymousUser": "Atleta Anonimo",
+  "subscriptionPackages": "Pacchetti Abbonamento",
+  "perMonth": "/mese",
+  "purchase": "Acquista",
+  "current": "Attuale",
+  "earnCreditsDescription": "Puoi guadagnare crediti pasto o crediti domanda AI guardando pubblicità",
+  "noCreditsMessage": "Non hai più crediti domanda AI. Puoi guadagnare crediti guardando pubblicità dalla pagina Guadagna Crediti.",
+  "aiGreeting": "Ciao! Analizziamo insieme i tuoi pasti. Come ti senti oggi?",
+  "selectMeal": "Seleziona Pasto",
+  "selectMealToAsk": "Seleziona il pasto su cui vuoi fare domande",
+  "noMealsToSelect": "Nessun pasto ancora",
+  "errorOccurred": "Scusa, si è verificato un errore. Per favore riprova.",
+  "aboutMeal": "Sto chiedendo di questo pasto",
+  
+  "aiDietitianAssistant": "Il Tuo Assistente Nutrizionista AI",
+  "analyzesMeals": "Analizza i tuoi pasti e fornisce raccomandazioni",
+  "totalCalories": "Calorie Totali",
+  "activityAndRoles": "Attività e Ruoli",
+  "mostConsumed": "Più consumato",
+  "statsLoadError": "Impossibile caricare le statistiche",
+  "errorOccurredWithDetails": "Scusa, si è verificato un errore. Per favore riprova. Errore: {error}",
+  "@errorOccurredWithDetails": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "foodName": "Nome Alimento",
+  "aiAnalyzing": "AI sta analizzando...",
+  "dailyProteinGoal": "Obiettivo Proteine Giornaliero",
+  "dailyCarbsGoal": "Obiettivo Carboidrati Giornaliero",
+  "caloriesKcal": "Calorie (kcal)",
+  "proteinGrams": "Proteine (grammi)",
+  "carbsGrams": "Carboidrati (grammi)",
+  "goalsUpdatedSuccessfully": "Obiettivi aggiornati con successo! 🎯",
+  "activityLevelUpdated": "Livello di attività aggiornato! 💪",
+  "dailyGoals": "Obiettivi Giornalieri",
+  "watchAdEarnCredits": "Guarda la Pubblicità, Guadagna Crediti!",
+  "earnCreditsPerAd": "Guadagna 2 pasti + 2 crediti domande per pubblicità",
+  "currentCredits": "I Tuoi Crediti Attuali",
+  "mealCredit": "Credito Pasto",
+  "questionCredit": "Credito Domanda",
+  "watchAdButton": "Guarda la Pubblicità",
+  "earnedCredits": "🎉 Hai guadagnato 2 pasti + 2 crediti domande!",
+  "cannotWatchAdNow": "Non puoi guardare pubblicità fino a quando non passano 24 ore. Tempo rimanente: {hours} ore",
+  "@cannotWatchAdNow": {
+    "placeholders": {
+      "hours": {
+        "type": "int"
+      }
+    }
+  },
+  "needLogin": "Devi effettuare l'accesso",
+  "subscriptionTitle": "Abbonamento",
+  "freePlan": "Gratuito",
+  "freePlanPrice": "0₺",
+  "freePlanPeriod": "Illimitato",
+  "freePlanFeatures1": "5 crediti pasti",
+  "freePlanFeatures2": "5 domande assistente AI",
+  "freePlanFeatures3": "Pubblicità",
+  "premiumPlanPrice": "199,99₺",
+  "premiumPlanPeriod": "Mensile",
+  "premiumPlanFeatures1": "100 crediti pasti",
+  "premiumPlanFeatures2": "100 domande assistente AI",
+  "premiumPlanFeatures3": "Esperienza senza pubblicità",
+  "premiumPlanFeatures4": "Supporto prioritario",
+  "premiumPlusPlanPrice": "399,99₺",
+  "premiumPlusPlanFeatures1": "Crediti pasti illimitati",
+  "premiumPlusPlanFeatures2": "Domande assistente AI illimitate",
+  "premiumPlusPlanFeatures3": "Tutte le funzionalità Premium",
+  "premiumPlusPlanFeatures4": "Statistiche avanzate",
+  "premiumPlusPlanFeatures5": "Raccomandazioni AI speciali",
+  "premiumPlusPlanFeatures6": "Supporto 24/7",
+  "viewPackages": "Visualizza pacchetti",
+  "errorOccurred": "Errore: {error}",
+  "@errorOccurred": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "myMessages": "I Miei Messaggi",
+  "noMessagesYet": "Nessun messaggio ancora",
+  "untitled": "Senza titolo",
+  "close": "Chiudi",
+  "deleteMessage": "Elimina",
+  "messageDeleteError": "Impossibile eliminare il messaggio: {error}",
+  "@messageDeleteError": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "now": "Ora",
+  "minutesAgo": "{minutes} minuti fa",
+  "@minutesAgo": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "hoursAgo": "{hours} ore fa",
+  "@hoursAgo": {
+    "placeholders": {
+      "hours": {
+        "type": "int"
+      }
+    }
+  },
+  "yesterday": "Ieri",
+  "daysAgo": "{days} giorni fa",
+  "@daysAgo": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "adminPanelTitle": "Pannello Admin",
+  "noAccess": "Non hai accesso a questa pagina.",
+  "statistics": "Statistiche",
+  "subscriptionStats": "Statistiche Abbonamento",
+  "sendBulkMessage": "Invia Messaggio di Massa",
+  "createScheduled": "Crea Messaggio Programmato",
+  "scheduledMessagesList": "Messaggi Programmati",
+  "deleteConfirm": "Sei sicuro di voler eliminare questo messaggio?",
+  "mealAddedSuccessfully": "Pasto aggiunto con successo! 🎉",
+  "selectMealOptional": "Seleziona Pasto (Opzionale)",
+  "askAboutMeal": "Chiedi su {mealTitle}...",
+  "@askAboutMeal": {
+    "placeholders": {
+      "mealTitle": {
+        "type": "String"
+      }
+    }
+  },
+  "askAiAssistant": "Chiedi all'assistente AI...",
+  "removeMealSelection": "Rimuovi selezione pasto",
+  "typing": "Sta scrivendo...",
+  "photo": "Foto",
+  "description": "Descrizione",
+  "totalCaloriesLabel": "Calorie Totali",
+  "notificationsOn": "Notifiche abilitate",
+  "notificationsOff": "Notifiche disabilitate",
+  "appSettings": "Impostazioni App",
+  "invalidEmailAddress": "Inserisci un indirizzo email valido",
+  "passwordResetLinkSent": "Il link di reset password è stato inviato al tuo indirizzo email.",
+  "okButton": "OK",
+  "sendButton": "Invia",
+  "cancelButton": "Annulla",
+  "anErrorOccurred": "Si è verificato un errore",
+  "pleaseTryAgain": "Si è verificato un errore. Per favore riprova.",
+  "unreadMessage": "{count} messaggi non letti",
+  "@unreadMessage": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "adminMessages": "Messaggi admin",
+  "titleAndPhotoRequired": "Titolo e foto sono obbligatori",
+  "atLeastOneItemRequired": "Devi aggiungere almeno un elemento",
+  "managementAndStatistics": "Gestione e statistiche",
+  "purchaseError": "Errore di acquisto: {error}",
+  "@purchaseError": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "subscriptionActivated": "🎉 Il tuo abbonamento {type} è stato attivato!",
+  "@subscriptionActivated": {
+    "placeholders": {
+      "type": {
+        "type": "String"
+      }
+    }
+  },
+  "subscriptionActivationFailed": "Impossibile attivare l'abbonamento: {error}",
+  "@subscriptionActivationFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "nextAdWaitHours": "Devi aspettare {hours} ore {minutes} minuti per la prossima pubblicità",
+  "@nextAdWaitHours": {
+    "placeholders": {
+      "hours": {
+        "type": "int"
+      },
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "nextAdWaitMinutes": "Devi aspettare {minutes} minuti per la prossima pubblicità",
+  "@nextAdWaitMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "adLoading": "Caricamento pubblicità...",
+  "watchAdButton": "Guarda la Pubblicità",
+  "earnUnlimitedCredits": "Puoi guadagnare crediti illimitati guardando pubblicità!"
+}
+
